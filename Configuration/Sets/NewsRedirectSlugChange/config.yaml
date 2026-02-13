@@ -1,0 +1,4 @@
+name: georgringer/news-redirect-slug-change
+label: 'News Redirect Slug Change'
+dependencies:
+  - georgringer/news

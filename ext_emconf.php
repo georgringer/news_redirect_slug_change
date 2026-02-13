@@ -13,7 +13,7 @@ $EM_CONF[$_EXTKEY] = [
         'depends' => [
             'typo3' => '13.4.0-13.4.99',
             'redirects' => '13.4.0-13.4.99',
-            'news' => '12.0.0-12.9.99',
+            'news' => '12.0.0-14.9.99',
         ],
         'conflicts' => [],
         'suggests' => [],

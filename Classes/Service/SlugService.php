@@ -172,7 +172,7 @@ class SlugService implements LoggerAwareInterface
     protected function initializeSettings(int $pageId): void
     {
         $this->site = $this->siteFinder->getSiteByPageId($pageId);
-        $settings = $this->site->getConfiguration()['redirectsNews'] ?? [];
+        $settings = $this->site->getSettings()->getAll()['redirectsNews'] ?? [];
         $this->autoCreateRedirects = (bool)($settings['autoCreateRedirects'] ?? true);
         if (!$this->context->getPropertyFromAspect('workspace', 'isLive')) {
             $this->autoCreateRedirects = false;
