@@ -1,0 +1,29 @@
+categories:
+    NewsRedirectSlugChange:
+        label: 'News Redirect Slug Change'
+
+settings:
+    redirectsNews.pageId:
+        label: 'Detail page ID'
+        description: 'Page UID of the news detail page. Can be overruled via PageTsConfig: tx_news.redirect.pageId = 456'
+        category: NewsRedirectSlugChange
+        type: page
+        default: 0
+    redirectsNews.autoCreateRedirects:
+        label: 'Auto-create redirects'
+        description: 'Automatically create redirects for news with a new slug (works only in LIVE workspace)'
+        category: NewsRedirectSlugChange
+        type: bool
+        default: true
+    redirectsNews.redirectTTL:
+        label: 'Redirect TTL (days)'
+        description: 'Time To Live in days for redirect records. 0 disables TTL (no expiration).'
+        category: NewsRedirectSlugChange
+        type: int
+        default: 0
+    redirectsNews.httpStatusCode:
+        label: 'HTTP status code'
+        description: 'HTTP status code for the redirect (e.g. 301, 307)'
+        category: NewsRedirectSlugChange
+        type: int
+        default: 307
