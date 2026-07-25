@@ -44,7 +44,7 @@ class DataHandlerSlugUpdateHook
             $table !== 'tx_news_domain_model_news'
             || empty($incomingFieldArray['path_segment'])
             || !MathUtility::canBeInterpretedAsInteger($id)
-            || !$dataHandler->checkRecordUpdateAccess($table, $id, $incomingFieldArray)
+            || !$dataHandler->hasPermissionToUpdate($table, BackendUtility::getRecord($table, (int)$id) ?? [])
         ) {
             return;
         }
